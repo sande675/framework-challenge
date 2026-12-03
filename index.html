@@ -1,180 +1,249 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Wayne Systems | Settings</title>
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Wayne Enterprises | System Settings</title>
 
-    <!--Bootstrap CSS-->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
+   <!--Bootstrap CSS-->
+   <link
+   href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+   rel="stylesheet">
+</head>
 
-    <!--Custom CSS-->
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<body class="bg-dark text-light">
 
-  <body>
-    <main
-      class="container min-vh-100 d-flex align-items-center justify-content-center py-5"
-    >
-      <section class="settings-panel w-100">
-        <header
-          class="panel-header d-flex justify-content-between align-items-center p-4"
-        >
+  <main class="container min-vh-100 d-flex align-items-center justify-content-center py-5">
+  
+    <div class="card bg-black border-secondary shadow-lg w-100" style="max-width:  950px;">
+
+      <header class="card-header bg-dark border-secondary p-4">
+        <div class="d-flex justify-content-between align-items-center">
+
           <div>
-            <div class="system-label">WAYNE ENTERPRISES // SYSTEM OS 1.623</div>
-            <h1 class="mb-1">BATCAVE SETTINGS</h1>
-            <p class="mb-0 text secondary">Configure environment</p>
+            <p class="text-warning small fw-bold mb-2">
+              WAYNE ENTERPRISES // SYSTEM 01
+            </p>
+
+            <h1 class="h3 fw-bold mb-1">
+              BATCAVE SETTINGS
+            </h1>
+
+            <p class="text-secondary small mb-0">
+              Configure your operational envrionment
+            </p>
           </div>
 
-          <div class="bat-symbol">
-            <span>🦇</span>
+          <div class="bg-warning text-dark rounded-circle d-flex align-items-center justify-content-center"
+               style="width: 60px; height: 60px;">
+               <span class="fs-2">🦇</span>
           </div>
-        </header>
 
-        <div class="row g-0">
-          <aside class="col-md-4 col-lg-3 sidebar p-3">
-            <p class="section-label">CONFIGURATION</p>
+        </div>
+      </header>
 
-            <nav class="nav flex-column gap-2">
-              <a class="nav-link active" href="#general">GENERAL</a>
-              <a class="nav-link" href="#security">SECURITY</a>
-              <a class="nav-link" href="#equipment">EQUIPMENT</a>
-              <a class="nav-link" href="#alerts">ALERTS</a>
-            </nav>
+      <div class="row g-0">
 
-            <div class="system-status mt-5 p-3">
-              <div class="section-label">SYSTEM STATUS</div>
-              <div class="status-indicator mt-2">
-                <span class="status-dot"></span>
-                ALL SYSTEMS FUNCTIONAL
-              </div>
-              <small class="text-secondary d-block mt-2">
-                Last synchronization: 02:14 AM
-              </small>
-            </div>
-          </aside>
+        <!--Sidebar-->
+        <aside class="col-md-4 col-lg-3 bg-dark border-end border-secondary p-3">
 
-          <!--Main Settings-->
-          <div class="col-md-8 col-lg-9 p-4 settings-content">
-            <div id="general">
-              <div
-                class="d-flex justify-content-between align-items-center mb-4"
-              >
-                <div>
-                  <p clas="section-label mb-1">PREFERENCES / 01</p>
-                  <h2>General Settings</h2>
-                </div>
-                <span class="badge rounded-pill security-badge"
-                  >AUTHORIZED</span
-                >
-              </div>
+          <p class="text-secondary small fw-bold mb-3">
+            CONFIGURATION
+          </p>
 
-              <!--Appearance-->
-              <div class="setting-card p-3 mb-3">
-                <div class="d-flex justify-content-between align-items-center">
-                  <div>
-                    <h3>Interface Theme</h3>
-                    <p class="text-secondary mb-0">
-                      Choose your preferred display mode.
-                    </p>
-                  </div>
+          <nav class="nav flex-column gap-2">
 
-                  <select class="form-select theme-select">
-                    <option>Dark Mode</option>
-                    <option>Stealth Mode</option>
-                    <option>High Contrast</option>
-                  </select>
-                </div>
-              </div>
+            <a href="#general" class="nav-link active bg-secondary text-warning rounded">
+              General
+            </a>
 
-              <!--Alerts-->
-              <div id="Alerts" class="setting-card p-3 mb-3">
-                <div class="d-flex justify-content-between align-items-center">
-                  <div>
-                    <h3>Mission alerts</h3>
-                    <p class="text-secondary mb-0">
-                      Receive alerts for new assignments
-                    </p>
-                  </div>
+            <a href="#security" class="nav-link text-light">
+              Security
+            </a>
 
-                  <div class="form-check form-switch">
-                    <input class="form-check-input" type="checkbox" checked />
-                  </div>
-                </div>
-              </div>
+            <a href="#equipment" class="nav-link text-light">
+              Equipment
+            </a>
 
-              <!--Security-->
-              <div id="security" class="setting-card p-3 mb-3">
-                <div class="d-flex justify-content-between align-items-center">
-                  <div>
-                    <h3>Facial Recognition</h3>
-                    <p class="text-secondary mb-0">
-                      Enable automated identity verification
-                    </p>
-                  </div>
+            <a href="#notfications" class="nav-link text-light">
+              Notifications
+            </a>
 
-                  <div class="form-check form-switch">
-                    <input class="form-check-input" type="checkbox" checked />
-                  </div>
-                </div>
-              </div>
+          </nav>
 
-              <!--Equipment-->
-              <div id="equipment" class="setting-card p-3 mb-3">
-                <div>
-                  <div class="d-flex justify-content-between">
-                    <div>
-                      <h3>Batmobile Engine Output</h3>
-                      <p class="text-secondary mb-2">
-                        Adjust performance capacity
-                      </p>
-                    </div>
-                    <span class="value-label">85%</span>
-                  </div>
+          <!--System Status-->
+          <div class="card bg-black border-secondary mt-5 p-3">
 
-                  <input
-                    type="range"
-                    class="form-range"
-                    min="0"
-                    max="100"
-                    value="85"
-                  />
-                </div>
-              </div>
+            <p class="text-secondary small fw-bold mb-2">
+              SYSTEM STATUS
+            </p>
 
-              <!--Warning-->
-              <div class="warning-panel p-3 mt-4">
-                <div class="d-flex gap-3 align-items-center">
-                  <span class="warning-icon">!</span>
-                  <div>
-                    <h3>WARNING: RESTRICTED ACCESS</h3>
-                    <p class="mb-0">
-                      Changes to classified eqipment require Alfred's
-                      authorization
-                    </p>
-                  </div>
-                </div>
-              </div>
+            <span class="badge text-bg-success align-self-start">
+              ● ALL SYSTEMS ONLINE
+            </span>
+
+            <small class="text-secondary mt-2">
+              Last synchronization: 02:14 AM
+            </small>
+
+          </div>
+
+        </aside>
+
+        <!--Main Settings-->
+        <section class="col-md-8 col-lg-9 p-4" id="general">
+
+          <div class="d-flex justify-content-between align-items-center mb-4">
+
+            <div>
+              <p class="text-secondary small fw-bold mb-1">
+                PREFERENCES / 01
+              </p>
+
+              <h2 class="h4 fw-bold mb-0">
+                General Settings
+              </h2>
             </div>
 
-            <!--Footer-->
-            <footer class="d-flex justify-content-end gap-2 mt-4">
-              <button class="btn btn-cancel">Cancel</button>
-              <button class="btn btn-save">Save Changes</button>
-            </footer>
+            <span class="badge text-bg-success">
+              AUTHORIZED
+            </span>
+
           </div>
-        </div>
 
-        <div class="panel-footer px-4 py-2">
-          WAYNE SYSTEMS V4.8.2 <span>//</span> GOTHAM CITY NETWORK
-        </div>
+          <!--Theme-->
+          <div class="card bg-dark border-secondary p-3 mb-3">
 
-      </section>
+            <div class="d-flex justify-content-between align-items-center gap-3">
 
-    </main>
-    
-  </body>
+              <div>
+                <h3 class="h6 fw-bold">Interface Theme</h3>
+
+                <p class="text-secondary small mb-0">
+                  Choose preferred display mode
+                </p>
+              </div>
+
+              <select class="form-select form-select-sm bg-black text-light border-secondary w-auto">
+
+                <option>Dark Mode</option>
+                <option>Stealth Mode</option>
+                <option>High Contrast</option>
+              </select>
+
+            </div>
+
+          </div>
+
+          <!--Notifications-->
+          <div class="card bg-dark border-secondary p-3 mb-3" id="notifications">
+
+            <div class="d-flex justify-content-between align-items-center">
+
+              <div>
+                <h3 class="h6 fw-bold">Mission Notifications</h3>
+
+                <p class="text-secondary small mb-0">
+                  Receive alerts for new assignments.
+                </p>
+              </div>
+
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" checked>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!--Security-->
+          <div class="card bg-dark border-secondary p-3 mb-3" id="security">
+
+            <div class="d-flex justify-content-between align-items-center">
+
+              <div>
+                <h3 class="h6 fw-bold">Facial Recognition</h3>
+
+                <p class="text-secondary small mb-0">
+                  Enable automated identity verification.
+                </p>
+              </div>
+
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" checked>
+              </div>
+
+            </div>
+              
+          </div>
+          
+          <!--Equipment-->
+          <div class="card bg-dark border-secondary p-3 mb-3" id="equipment">
+
+            <div class="d-flex justify-content-between">
+
+              <div>
+                <h3 class="h6 fw-bold">Batmobile Engine Output</h3>
+
+                <p class="text-secondary small mb-2">
+                  Adjust performance capacity.
+                </p>
+              </div>
+
+              <span class="badge text-bg-warning align-self-start">
+                85%
+              </span>
+
+            </div>
+
+            <input type="range" class="form-range" min="0" max="100" value="85">
+
+          </div>
+
+          <!--Warning-->
+          <div class="alert alert-warning d-flex align-items-center gap-3 mt-4 mb-0">
+
+            <span class="fs-4 fw-bold">!</span>
+
+            <div>
+              <h3 class="h6 fw-bold mb-1">
+                RESTRICTED ACCESS
+              </h3>
+
+              <p class="small mb-0">
+                Changes to classified equipment require Alfred's authorization.
+              </p>
+            </div>
+
+          </div>
+
+          <!--Buttons-->
+          <footer class="d-flex justify-content-end gap-2 mt-4">
+
+            <button class="btn btn-outline-secondary">
+              Cancel
+            </button>
+
+            <button class="btn btn-warning fw-bold">
+              Save Changes
+            </button>
+
+          </footer>
+
+        </section>
+
+      </div>
+
+      <!--Footer-->
+      <footer class="card-footer bg-dark border-secondary text-secondary small">
+        WAYNE SYSTEMS v4.8.2
+        <span class="text-warning mx-2">//</span>
+        GOTHAM CITY NETWORK
+      </footer>
+      
+    </div>
+
+  </main>
+  
+</body>
 </html>
